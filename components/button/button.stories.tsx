@@ -23,6 +23,17 @@ const meta: Meta<typeof Button> = {
     disabled: {
       control: "boolean",
     },
+    size: {
+      name: "Size",
+      description: "Size of the button",
+      control: "select",
+      options: ["sm", "md", "lg"],
+      table: {
+        defaultValue: {
+          summary: "md",
+        },
+      },
+    },
   },
 };
 
