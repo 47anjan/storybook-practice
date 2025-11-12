@@ -6,6 +6,7 @@ const meta: Meta<typeof Button> = {
   component: Button,
   args: {
     children: "Button",
+    disabled: false,
   },
   argTypes: {
     variant: {
@@ -18,6 +19,9 @@ const meta: Meta<typeof Button> = {
           summary: "default",
         },
       },
+    },
+    disabled: {
+      control: "boolean",
     },
   },
 };
